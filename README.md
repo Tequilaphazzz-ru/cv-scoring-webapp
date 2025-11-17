@@ -1,40 +1,40 @@
-# Candidate Resume Evaluation
+# Оценка резюме кандидата
 
-This project is a **Streamlit** web application that evaluates how well a candidate's resume matches a specific job's requirements using OpenAI's **GPT-4** model.
+Этот проект представляет собой веб-приложение на **Streamlit**, которое оценивает, насколько резюме кандидата соответствует требованиям конкретной вакансии, используя модель **GPT-4** от OpenAI.
 
-## Functionality
+## Функциональность
 
-  - **Data Input**: The user inputs the URL for the job description and the URL for the candidate's resume.
-  - **Data Extraction**: The application retrieves the HTML content from the specified URLs using the `requests` library.
-  - **Data Analysis**: Using the `BeautifulSoup` library, information from the job description and the candidate's resume is extracted.
-  - **Match Assessment**: The application sends a request to the GPT-4 model to assess how well the candidate's resume matches the job description.
-  - **Displaying Results**: The assessment results are displayed on the web interface using the Streamlit library.
+  - **Ввод данных**: Пользователь вводит URL-адрес с описанием вакансии и URL-адрес с резюме кандидата.
+  - **Извлечение данных**: Приложение получает HTML-содержимое по указанным URL-адресам, используя библиотеку `requests`.
+  - **Анализ данных**: С помощью библиотеки `BeautifulSoup` извлекается информация из описания вакансии и резюме кандидата.
+  - **Оценка соответствия**: Приложение отправляет запрос к модели GPT-4 для оценки того, насколько резюме кандидата соответствует описанию вакансии.
+  - **Отображение результатов**: Результаты оценки отображаются в веб-интерфейсе с помощью библиотеки Streamlit.
 
-## Technology Stack
+## Стек технологий
 
-  - **Python**
-  - **Streamlit**
-  - **BeautifulSoup** for HTML parsing
-  - **OpenAI** for natural language processing
-  - **Requests** for HTTP requests
+  - **Python**
+  - **Streamlit**
+  - **BeautifulSoup** для парсинга HTML
+  - **OpenAI** для обработки естественного языка (NLP)
+  - **Requests** для HTTP-запросов
 
-## How to Use
+## Как использовать
 
-1.  Install the required dependencies:
+1.  Установите необходимые зависимости:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-2.  Run the application:
+2.  Запустите приложение:
 
 ```bash
 streamlit run streamlit_app.py
 ```
 
-3.  Enter the URL for the job description and the URL for the candidate's resume in the respective fields.
-4.  Click the "Evaluate Resume" button to start the assessment process.
+3.  Введите URL-адрес описания вакансии и URL-адрес резюме кандидата в соответствующие поля.
+4.  Нажмите кнопку "Evaluate Resume", чтобы запустить процесс оценки.
 
-## Note
+## Примечание
 
-To use the candidate resume evaluation feature, an OpenAI API key is required, which you must provide in the `streamlit_app.py` file.
+Для использования функции оценки резюме кандидата требуется API-ключ OpenAI, который необходимо указать в файле `streamlit_app.py`.
